@@ -1,10 +1,10 @@
 {
   "stage": "results",
   "date": "2026-11-29",
-  "checkedAt": "2026-11-29T16:28:14+09:00",
+  "checkedAt": "2026-11-29T16:30:14+09:00",
   "success": true,
   "attempts": 1,
-  "status": "partial",
+  "status": "checked",
   "confirmedRaces": [
     "jra-2026-11-29-tokyo-1",
     "jra-2026-11-29-tokyo-2",
@@ -28,12 +28,13 @@
     "jra-2026-11-29-kyoto-8",
     "jra-2026-11-29-kyoto-9",
     "jra-2026-11-29-kyoto-10",
-    "jra-2026-11-29-kyoto-11"
-  ],
-  "newlyConfirmedRaces": [],
-  "pendingRaces": [
+    "jra-2026-11-29-kyoto-11",
     "jra-2026-11-29-kyoto-12"
   ],
+  "newlyConfirmedRaces": [
+    "jra-2026-11-29-kyoto-12"
+  ],
+  "pendingRaces": [],
   "failedRaces": [],
   "officialUrls": [
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0105202605080120261129%2FF2",
@@ -61,5 +62,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0108202605081120261129%2F22",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0108202605081220261129%2FD7"
   ],
-  "completedAt": "2026-11-29T16:29:03+09:00"
+  "completedAt": "2026-11-29T16:31:01+09:00"
 }
