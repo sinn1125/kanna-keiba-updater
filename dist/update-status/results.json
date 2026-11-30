@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-11-30",
-  "checkedAt": "2026-11-30T15:17:16+09:00",
+  "checkedAt": "2026-11-30T15:19:17+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -17,18 +17,7 @@
     "jra-2026-11-30-tokyo-9",
     "jra-2026-11-30-tokyo-10"
   ],
-  "newlyConfirmedRaces": [
-    "jra-2026-11-30-tokyo-1",
-    "jra-2026-11-30-tokyo-2",
-    "jra-2026-11-30-tokyo-3",
-    "jra-2026-11-30-tokyo-4",
-    "jra-2026-11-30-tokyo-5",
-    "jra-2026-11-30-tokyo-6",
-    "jra-2026-11-30-tokyo-7",
-    "jra-2026-11-30-tokyo-8",
-    "jra-2026-11-30-tokyo-9",
-    "jra-2026-11-30-tokyo-10"
-  ],
+  "newlyConfirmedRaces": [],
   "pendingRaces": [
     "jra-2026-11-30-tokyo-11",
     "jra-2026-11-30-tokyo-12"
@@ -46,5 +35,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0105202605090920261130%2FC2",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0105202605091020261130%2FB7"
   ],
-  "completedAt": "2026-11-30T15:17:44+09:00"
+  "completedAt": "2026-11-30T15:19:45+09:00"
 }
