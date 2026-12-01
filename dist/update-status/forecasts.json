@@ -1,8 +1,8 @@
 {
   "stage": "forecasts",
-  "date": "2026-11-30",
-  "checkedAt": "2026-11-30T16:57:51+09:00",
+  "date": "2026-12-01",
+  "checkedAt": "2026-12-01T23:22:27+09:00",
   "success": true,
-  "attempts": 1,
-  "completedAt": "2026-11-30T16:58:19+09:00"
+  "status": "no-meeting",
+  "completedAt": "2026-12-01T23:22:41+09:00"
 }
