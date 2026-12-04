@@ -1,8 +1,8 @@
 {
   "stage": "forecasts",
-  "date": "2026-12-04",
-  "checkedAt": "2026-12-04T22:31:55+09:00",
-  "success": true,
-  "status": "no-meeting",
-  "completedAt": "2026-12-04T22:32:07+09:00"
+  "date": "2026-12-05",
+  "checkedAt": "2026-12-05T01:52:04+09:00",
+  "success": false,
+  "error": "ValueError: No official entries yet; this component will retry independently next run",
+  "completedAt": "2026-12-05T01:52:25+09:00"
 }
