@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-05",
-  "checkedAt": "2026-12-05T15:11:22+09:00",
+  "checkedAt": "2026-12-05T15:13:22+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -57,6 +57,7 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605010720261205%2F28",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605010820261205%2FDD",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605010920261205%2F92",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605011020261205%2F87",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605010120261205%2FC8",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605010220261205%2F7D",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605010320261205%2F32",
@@ -78,5 +79,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604010920261205%2FAB",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604011020261205%2FA0"
   ],
-  "completedAt": "2026-12-05T15:11:59+09:00"
+  "completedAt": "2026-12-05T15:13:59+09:00"
 }
