@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-05",
-  "checkedAt": "2026-12-05T15:25:22+09:00",
+  "checkedAt": "2026-12-05T15:27:22+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -38,9 +38,7 @@
     "jra-2026-12-05-chukyo-10",
     "jra-2026-12-05-chukyo-11"
   ],
-  "newlyConfirmedRaces": [
-    "jra-2026-12-05-chukyo-11"
-  ],
+  "newlyConfirmedRaces": [],
   "pendingRaces": [
     "jra-2026-12-05-nakayama-11",
     "jra-2026-12-05-nakayama-12",
@@ -82,5 +80,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604011020261205%2FA0",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604011120261205%2F55"
   ],
-  "completedAt": "2026-12-05T15:26:02+09:00"
+  "completedAt": "2026-12-05T15:28:01+09:00"
 }
