@@ -1,8 +1,8 @@
 {
   "stage": "odds",
-  "date": "2026-12-16",
-  "checkedAt": "2026-12-16T13:07:01+09:00",
-  "success": true,
-  "status": "no-meeting",
-  "completedAt": "2026-12-16T13:07:15+09:00"
+  "date": "2026-12-17",
+  "checkedAt": "2026-12-17T13:42:24+09:00",
+  "success": false,
+  "error": "ValueError: Official meeting index has no readable meeting links",
+  "completedAt": "2026-12-17T13:42:45+09:00"
 }
