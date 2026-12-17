@@ -1,8 +1,8 @@
 {
   "stage": "histories",
   "date": "2026-12-17",
-  "checkedAt": "2026-12-17T13:45:11+09:00",
-  "success": false,
-  "error": "ValueError: Official meeting index has no readable meeting links",
-  "completedAt": "2026-12-17T13:45:39+09:00"
+  "checkedAt": "2026-12-17T14:40:48+09:00",
+  "success": true,
+  "status": "no-meeting",
+  "completedAt": "2026-12-17T14:41:00+09:00"
 }
