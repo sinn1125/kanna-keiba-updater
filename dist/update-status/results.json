@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-19",
-  "checkedAt": "2026-12-19T13:03:02+09:00",
+  "checkedAt": "2026-12-19T13:05:02+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -46,5 +46,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050520261219%2FF1",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050620261219%2FA6"
   ],
-  "completedAt": "2026-12-19T13:03:42+09:00"
+  "completedAt": "2026-12-19T13:05:42+09:00"
 }
