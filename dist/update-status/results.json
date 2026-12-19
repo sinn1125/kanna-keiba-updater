@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-19",
-  "checkedAt": "2026-12-19T13:23:02+09:00",
+  "checkedAt": "2026-12-19T14:01:31+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -15,19 +15,23 @@
     "jra-2026-12-19-nakayama-4: Result has no registered race: jra-2026-12-19-nakayama-4",
     "jra-2026-12-19-nakayama-5: Result has no registered race: jra-2026-12-19-nakayama-5",
     "jra-2026-12-19-nakayama-6: Result has no registered race: jra-2026-12-19-nakayama-6",
+    "jra-2026-12-19-nakayama-7: Result has no registered race: jra-2026-12-19-nakayama-7",
     "jra-2026-12-19-hanshin-1: Result has no registered race: jra-2026-12-19-hanshin-1",
     "jra-2026-12-19-hanshin-2: Result has no registered race: jra-2026-12-19-hanshin-2",
     "jra-2026-12-19-hanshin-3: Result has no registered race: jra-2026-12-19-hanshin-3",
     "jra-2026-12-19-hanshin-4: Result has no registered race: jra-2026-12-19-hanshin-4",
     "jra-2026-12-19-hanshin-5: Result has no registered race: jra-2026-12-19-hanshin-5",
     "jra-2026-12-19-hanshin-6: Result has no registered race: jra-2026-12-19-hanshin-6",
+    "jra-2026-12-19-hanshin-7: Result has no registered race: jra-2026-12-19-hanshin-7",
+    "jra-2026-12-19-hanshin-8: Result has no registered race: jra-2026-12-19-hanshin-8",
     "jra-2026-12-19-chukyo-1: Result has no registered race: jra-2026-12-19-chukyo-1",
     "jra-2026-12-19-chukyo-2: Result has no registered race: jra-2026-12-19-chukyo-2",
     "jra-2026-12-19-chukyo-3: Result has no registered race: jra-2026-12-19-chukyo-3",
     "jra-2026-12-19-chukyo-4: Result has no registered race: jra-2026-12-19-chukyo-4",
     "jra-2026-12-19-chukyo-5: Result has no registered race: jra-2026-12-19-chukyo-5",
     "jra-2026-12-19-chukyo-6: Result has no registered race: jra-2026-12-19-chukyo-6",
-    "jra-2026-12-19-chukyo-7: Result has no registered race: jra-2026-12-19-chukyo-7"
+    "jra-2026-12-19-chukyo-7: Result has no registered race: jra-2026-12-19-chukyo-7",
+    "jra-2026-12-19-chukyo-8: Result has no registered race: jra-2026-12-19-chukyo-8"
   ],
   "officialUrls": [
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605050120261219%2F04",
@@ -36,19 +40,23 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605050420261219%2F23",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605050520261219%2FD8",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605050620261219%2F8D",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605050720261219%2F42",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050120261219%2FE2",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050220261219%2F97",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050320261219%2F4C",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050420261219%2F01",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050520261219%2FB6",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050620261219%2F6B",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050720261219%2F20",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605050820261219%2FD5",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050120261219%2F1D",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050220261219%2FD2",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050320261219%2F87",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050420261219%2F3C",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050520261219%2FF1",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050620261219%2FA6",
-    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050720261219%2F5B"
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050720261219%2F5B",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604050820261219%2F10"
   ],
-  "completedAt": "2026-12-19T13:23:41+09:00"
+  "completedAt": "2026-12-19T14:02:28+09:00"
 }
