@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-20",
-  "checkedAt": "2026-12-20T14:09:14+09:00",
+  "checkedAt": "2026-12-20T14:11:14+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -32,7 +32,8 @@
     "jra-2026-12-20-chukyo-5: Result has no registered race: jra-2026-12-20-chukyo-5",
     "jra-2026-12-20-chukyo-6: Result has no registered race: jra-2026-12-20-chukyo-6",
     "jra-2026-12-20-chukyo-7: Result has no registered race: jra-2026-12-20-chukyo-7",
-    "jra-2026-12-20-chukyo-8: Result has no registered race: jra-2026-12-20-chukyo-8"
+    "jra-2026-12-20-chukyo-8: Result has no registered race: jra-2026-12-20-chukyo-8",
+    "jra-2026-12-20-chukyo-9: Result has no registered race: jra-2026-12-20-chukyo-9"
   ],
   "officialUrls": [
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060120261220%2F2C",
@@ -58,7 +59,8 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060520261220%2F19",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060620261220%2FCE",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060720261220%2F83",
-    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060820261220%2F38"
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060820261220%2F38",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060920261220%2FED"
   ],
-  "completedAt": "2026-12-20T14:10:00+09:00"
+  "completedAt": "2026-12-20T14:12:02+09:00"
 }
