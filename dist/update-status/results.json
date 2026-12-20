@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-20",
-  "checkedAt": "2026-12-20T13:11:04+09:00",
+  "checkedAt": "2026-12-20T13:45:14+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -15,19 +15,22 @@
     "jra-2026-12-20-nakayama-4: Result has no registered race: jra-2026-12-20-nakayama-4",
     "jra-2026-12-20-nakayama-5: Result has no registered race: jra-2026-12-20-nakayama-5",
     "jra-2026-12-20-nakayama-6: Result has no registered race: jra-2026-12-20-nakayama-6",
+    "jra-2026-12-20-nakayama-7: Result has no registered race: jra-2026-12-20-nakayama-7",
     "jra-2026-12-20-hanshin-1: Result has no registered race: jra-2026-12-20-hanshin-1",
     "jra-2026-12-20-hanshin-2: Result has no registered race: jra-2026-12-20-hanshin-2",
     "jra-2026-12-20-hanshin-3: Result has no registered race: jra-2026-12-20-hanshin-3",
     "jra-2026-12-20-hanshin-4: Result has no registered race: jra-2026-12-20-hanshin-4",
     "jra-2026-12-20-hanshin-5: Result has no registered race: jra-2026-12-20-hanshin-5",
     "jra-2026-12-20-hanshin-6: Result has no registered race: jra-2026-12-20-hanshin-6",
+    "jra-2026-12-20-hanshin-7: Result has no registered race: jra-2026-12-20-hanshin-7",
     "jra-2026-12-20-chukyo-1: Result has no registered race: jra-2026-12-20-chukyo-1",
     "jra-2026-12-20-chukyo-2: Result has no registered race: jra-2026-12-20-chukyo-2",
     "jra-2026-12-20-chukyo-3: Result has no registered race: jra-2026-12-20-chukyo-3",
     "jra-2026-12-20-chukyo-4: Result has no registered race: jra-2026-12-20-chukyo-4",
     "jra-2026-12-20-chukyo-5: Result has no registered race: jra-2026-12-20-chukyo-5",
     "jra-2026-12-20-chukyo-6: Result has no registered race: jra-2026-12-20-chukyo-6",
-    "jra-2026-12-20-chukyo-7: Result has no registered race: jra-2026-12-20-chukyo-7"
+    "jra-2026-12-20-chukyo-7: Result has no registered race: jra-2026-12-20-chukyo-7",
+    "jra-2026-12-20-chukyo-8: Result has no registered race: jra-2026-12-20-chukyo-8"
   ],
   "officialUrls": [
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060120261220%2F2C",
@@ -36,19 +39,22 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060420261220%2F4B",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060520261220%2F00",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060620261220%2FB5",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605060720261220%2F6A",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060120261220%2F0A",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060220261220%2FBF",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060320261220%2F74",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060420261220%2F29",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060520261220%2FDE",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060620261220%2F93",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605060720261220%2F48",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060120261220%2F45",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060220261220%2FFA",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060320261220%2FAF",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060420261220%2F64",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060520261220%2F19",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060620261220%2FCE",
-    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060720261220%2F83"
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060720261220%2F83",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0107202604060820261220%2F38"
   ],
-  "completedAt": "2026-12-20T13:11:44+09:00"
+  "completedAt": "2026-12-20T13:45:59+09:00"
 }
