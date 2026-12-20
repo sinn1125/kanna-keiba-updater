@@ -1,9 +1,9 @@
 {
   "stage": "weights",
   "date": "2026-12-20",
-  "checkedAt": "2026-12-20T13:45:17+09:00",
+  "checkedAt": "2026-12-20T23:20:23+09:00",
   "success": false,
   "attempts": 2,
   "error": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'scripts/import-jra-entries.py', '--date', '2026-12-20']' returned non-zero exit status 1.",
-  "completedAt": "2026-12-20T13:45:59+09:00"
+  "completedAt": "2026-12-20T23:21:09+09:00"
 }
