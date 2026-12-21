@@ -1,8 +1,8 @@
 {
   "stage": "histories",
-  "date": "2026-12-20",
-  "checkedAt": "2026-12-20T23:21:01+09:00",
-  "success": false,
-  "error": "ValueError: No official entries yet; this component will retry independently next run",
-  "completedAt": "2026-12-20T23:21:26+09:00"
+  "date": "2026-12-21",
+  "checkedAt": "2026-12-21T13:02:33+09:00",
+  "success": true,
+  "status": "no-meeting",
+  "completedAt": "2026-12-21T13:02:45+09:00"
 }
