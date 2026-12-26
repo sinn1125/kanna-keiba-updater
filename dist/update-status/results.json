@@ -1,7 +1,7 @@
 {
   "stage": "results",
   "date": "2026-12-26",
-  "checkedAt": "2026-12-26T13:59:40+09:00",
+  "checkedAt": "2026-12-26T14:01:40+09:00",
   "success": true,
   "attempts": 1,
   "status": "partial",
@@ -16,6 +16,7 @@
     "jra-2026-12-26-nakayama-5: Result has no registered race: jra-2026-12-26-nakayama-5",
     "jra-2026-12-26-nakayama-6: Result has no registered race: jra-2026-12-26-nakayama-6",
     "jra-2026-12-26-nakayama-7: Result has no registered race: jra-2026-12-26-nakayama-7",
+    "jra-2026-12-26-nakayama-8: Result has no registered race: jra-2026-12-26-nakayama-8",
     "jra-2026-12-26-hanshin-1: Result has no registered race: jra-2026-12-26-hanshin-1",
     "jra-2026-12-26-hanshin-2: Result has no registered race: jra-2026-12-26-hanshin-2",
     "jra-2026-12-26-hanshin-3: Result has no registered race: jra-2026-12-26-hanshin-3",
@@ -33,6 +34,7 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605070520261226%2FE1",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605070620261226%2F96",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605070720261226%2F4B",
+    "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0106202605070820261226%2F00",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070120261226%2FEB",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070220261226%2FA0",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070320261226%2F55",
@@ -42,5 +44,5 @@
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070720261226%2F29",
     "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde0109202605070820261226%2FDE"
   ],
-  "completedAt": "2026-12-26T14:00:13+09:00"
+  "completedAt": "2026-12-26T14:02:14+09:00"
 }
