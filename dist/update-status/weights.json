@@ -1,8 +1,8 @@
 {
   "stage": "weights",
-  "date": "2026-12-30",
-  "checkedAt": "2026-12-30T23:03:16+09:00",
-  "success": true,
-  "status": "no-meeting",
-  "completedAt": "2026-12-30T23:03:32+09:00"
+  "date": "2026-12-31",
+  "checkedAt": "2026-12-31T00:58:23+09:00",
+  "success": false,
+  "error": "ValueError: Official meeting index has no readable meeting links",
+  "completedAt": "2026-12-31T00:58:44+09:00"
 }
