@@ -1,12 +1,12 @@
 {
   "stage": "results",
   "date": "2027-01-02",
-  "checkedAt": "2027-01-02T15:00:43+09:00",
+  "checkedAt": "2027-01-02T15:02:43+09:00",
   "success": true,
   "attempts": 1,
   "status": "no-official-result-links",
   "confirmedRaces": [],
   "failedRaces": [],
   "officialUrls": [],
-  "completedAt": "2027-01-02T15:01:16+09:00"
+  "completedAt": "2027-01-02T15:03:16+09:00"
 }
