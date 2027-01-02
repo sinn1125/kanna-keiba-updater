@@ -1,8 +1,9 @@
 {
   "stage": "weights",
   "date": "2027-01-02",
-  "checkedAt": "2027-01-02T01:32:48+09:00",
+  "checkedAt": "2027-01-02T13:54:27+09:00",
   "success": false,
-  "error": "ValueError: JRA response status 403",
-  "completedAt": "2027-01-02T01:33:10+09:00"
+  "attempts": 2,
+  "error": "CalledProcessError: Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'scripts/import-jra-entries.py', '--date', '2027-01-02']' returned non-zero exit status 1.",
+  "completedAt": "2027-01-02T13:55:08+09:00"
 }
