@@ -1,8 +1,12 @@
 {
   "stage": "results",
-  "date": "2027-01-01",
-  "checkedAt": "2027-01-01T16:01:58+09:00",
-  "success": false,
-  "error": "ValueError: Official meeting index has no readable meeting links",
-  "completedAt": "2027-01-01T16:02:19+09:00"
+  "date": "2027-01-02",
+  "checkedAt": "2027-01-02T13:57:07+09:00",
+  "success": true,
+  "attempts": 1,
+  "status": "no-official-result-links",
+  "confirmedRaces": [],
+  "failedRaces": [],
+  "officialUrls": [],
+  "completedAt": "2027-01-02T13:57:41+09:00"
 }
